@@ -299,7 +299,7 @@ $profil = mysqli_fetch_array(mysqli_query($konek, "select * from profil"));
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.6224601838903!2d110.40061419999999!3d-7.723593299999993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a593815dc7283%3A0x8bdabdd22cdd173!2sPemerintah%20Kalurahan%20Sardonoharjo!5e0!3m2!1sid!2sid!4v1765397697528!5m2!1sid!2sid" width="100%" height="650" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
     </section>
-    >
+    
 
     <footer id="footer">
         <div class="container">
@@ -337,5 +337,4 @@ $profil = mysqli_fetch_array(mysqli_query($konek, "select * from profil"));
     
     <script src="https://cdn.jsdelivr.net/npm/promise-polyfill"></script>
 </body>
-
 </html>

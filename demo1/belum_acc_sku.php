@@ -84,11 +84,8 @@
         if(isset($_POST['check']))
         {
                     foreach ($_POST['check'] as $value){
-                        // echo $value;
                         $ubah = "UPDATE data_request_sku set status =2 where id_request_sku = $value"; 
-
                         $query = mysqli_query($konek,$ubah);
-
                         if($query) {
                             echo "<script language='javascript'>swal('Selamat...', 'ACC Berhasil!', 'success');</script>" ;
                             echo '<meta http-equiv="refresh" content="3; url=?halaman=belum_acc_sku">';
@@ -96,7 +93,6 @@
                             echo "<script language='javascript'>swal('Gagal...', 'ACC Gagal!', 'error');</script>" ;
                             echo '<meta http-equiv="refresh" content="3; url=?halaman=belum_acc_sku">';
                         }
-
                     }
         }
     }

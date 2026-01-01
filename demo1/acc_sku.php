@@ -85,11 +85,8 @@
 if (isset($_POST['acc'])) {
 	if (isset($_POST['check'])) {
 		foreach ($_POST['check'] as $value) {
-			// echo $value;
 			$ubah = "UPDATE data_request_sku set status =1 where id_request_sku = $value";
-
 			$query = mysqli_query($konek, $ubah);
-
 			if ($query) {
 				echo "<script language='javascript'>swal('Selamat...', 'ACC Staf Berhasil!', 'success');</script>";
 				echo '<meta http-equiv="refresh" content="3; url=?halaman=sudah_acc_sku">';

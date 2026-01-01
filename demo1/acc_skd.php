@@ -79,7 +79,6 @@
 if (isset($_POST['acc'])) {
 	if (isset($_POST['check'])) {
 		foreach ($_POST['check'] as $value) {
-			// echo $value;
 			$ubah = "UPDATE data_request_skd set status =1 where id_request_skd = $value";
 
 			$query = mysqli_query($konek, $ubah);

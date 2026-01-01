@@ -81,11 +81,8 @@
         if(isset($_POST['check']))
         {
                     foreach ($_POST['check'] as $value){
-                        // echo $value;
-                        $ubah = "UPDATE data_request_skd set status =2 where id_request_skd = $value"; 
-
+                        $ubah = "UPDATE data_request_skd set status =2 where id_request_skd = $value";
                         $query = mysqli_query($konek,$ubah);
-
                         if($query) {
                             echo "<script language='javascript'>swal('Selamat...', 'ACC Berhasil!', 'success');</script>" ;
                             echo '<meta http-equiv="refresh" content="3; url=?halaman=belum_acc_skd">';
